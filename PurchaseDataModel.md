@@ -20,4 +20,4 @@ private String purchaseSignature;
 private String rawResponse;
 ```
 
-Getters and Setters provided for all the properties.
+**Getters and Setters provided for all the properties.**
