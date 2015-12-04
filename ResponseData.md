@@ -18,4 +18,4 @@ private String purchaseToken;
 private boolean autoRenewing;
 ```
 
-Getters and Setters are provided for all the properties.
+**Getters and Setters are provided for all the properties.**
