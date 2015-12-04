@@ -16,4 +16,4 @@ private Double priceValue;
 private String priceText;
 ```
 
-Getters and Setters are provided for all the properties.
+**Getters and Setters are provided for all the properties.**
